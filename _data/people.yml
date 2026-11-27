@@ -11,7 +11,7 @@ current:
 - name: Nicolas Houdré
   role: PhD student, Université Paris Cité
   note: Foundation models for Earth observation (co-supervised with Sylvain Lobry, Camille Kurtz, Laurent Wendling and Dino Ienco)
-  website: ""
+  website: "https://www.linkedin.com/in/nicolas-houdr%C3%A9-56b7561b8/"
 - name: Jonas Klotz
   role: Visiting PhD student (January-April 2027), BIFOLD / TU Berlin
   note: "Computer vision interpretability in remote sensing (official supervisor: Begüm Demir; supervised here with Cassio Fraga-Dantas)"
@@ -23,15 +23,15 @@ current:
 - name: Timothée Bonte
   role: Research engineer, Inria
   note: Foundation models for agriculture, AgriScienceFM project (co-supervised with Roberto Interdonato and Dino Ienco)
-  website: ""
+  website: "https://www.linkedin.com/in/timothee-bonte-lft/"
 - name: Timothée Stassin
   role: Postdoctoral researcher, GFZ Potsdam
   note: Automated assistance for the FAO global forest assessment (co-supervised with Martin Herold)
-  website: ""
+  website: "https://www.linkedin.com/in/timothee-stassin/"
 - name: Ron van Bree
   role: PhD student, Wageningen University
   note: Hybrid AI for crop modeling (co-supervised with Ioannis Athanasiadis)
-  website: ""
+  website: "https://ronvree.github.io/"
 alumni:
 - name: Ananthu Aniraj
   role: PhD, Inria (2023-2026)
@@ -54,9 +54,9 @@ alumni:
   note: Assessing land use following tropical deforestation (awarded April 2023; co-supervised with Martin Herold and Vicky de Sy, the main supervisors, and Jan Verbesselt)
   website: "https://www.linkedin.com/in/robert-masolele-b501427b/"
 - name: Pallavi Jain
-  role: Postdoc, CIHEAM-IAMM and Inria (2023-2026)
+  role: Postdoc, CIHEAM-IAMM and Inria (2023-2026), now postdoc at the Image Processing Laboratory (IPL), University of Valencia
   note: Text/satellite cross-modal self-supervised learning (main supervisor, with Tristan Berchoux, Dino Ienco, and Roberto Interdonato)
-  website: ""
+  website: "https://www.linkedin.com/in/pallavi-jain-ds/"
 - name: Konstantinos Panousis
   role: Postdoc, Inria (2023-2025), now assistant professor at the Athens University of Economics and Business
   note: Probabilistic concept bottleneck models (main supervisor, with Dino Ienco)
